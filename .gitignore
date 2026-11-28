@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# opinion pilot: contest-data derivatives + large external resources (rules art. 7 bis / 13)
+opinion/data/
+opinion/external/nrc/
+opinion/external/nrc21/
+opinion/external/nrc21.zip
+opinion/external/nrc.zip
