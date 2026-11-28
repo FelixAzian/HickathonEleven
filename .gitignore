@@ -228,3 +228,9 @@ opinion/external/nrc/
 opinion/external/nrc21/
 opinion/external/nrc21.zip
 opinion/external/nrc.zip
+topics/data/
+topics/external/gdelt/
+
+# large contest data files (keep local only)
+data/sample_x_*
+data/x_*.csv
