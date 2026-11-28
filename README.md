@@ -1,5 +1,9 @@
 # Hi!ckathon #7 : Groupe 11
 
+Team score : Felix, Gabriel.
+
+Team question : Maelyne, Lou, Léo, Nicolas.
+
 > The present code is developed during a contest called « HI!CKATHON » organized at the request of HEC Paris and Institut Polytechnique de Paris, in the context of the Hi ! PARIS Center
 
 Dépôt officiel du Hi!ckathon #7 : **TODO, ajouter le lien** (obligatoire si ce dépôt est public, voir le règlement).
