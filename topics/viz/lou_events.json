@@ -1,0 +1,177 @@
+{
+ "source": "digitised",
+ "note": "APPROXIMATE: values read off Lou's figure (pitch version). Replace with the exact export: python topics/17_build_site.py --lou-results <Lou's results/ folder>.",
+ "description": "Change in V3 Anger Score vs the pre-event baseline. Non-procedural speeches with at least 20 words. Pointwise 95% day-cluster bootstrap CIs, no multiplicity correction. First 30 days = first post-event bin; post = mean of valid bins up to 180 days.",
+ "rows": [
+  {
+   "event": "Cambridge Analytica",
+   "date": "2018-03-27",
+   "theme": "Digital, AI & media",
+   "series": "UK",
+   "level": "country",
+   "first": {
+    "delta": 0.13,
+    "lo": 0.035,
+    "hi": 0.22
+   },
+   "post": {
+    "delta": 0.045,
+    "lo": 0.005,
+    "hi": 0.085
+   }
+  },
+  {
+   "event": "Cambridge Analytica",
+   "date": "2018-03-27",
+   "theme": "Digital, AI & media",
+   "series": "France",
+   "level": "country",
+   "first": {
+    "delta": 0.065,
+    "lo": 0.005,
+    "hi": 0.13
+   },
+   "post": {
+    "delta": 0.025,
+    "lo": -0.02,
+    "hi": 0.068
+   }
+  },
+  {
+   "event": "Cambridge Analytica",
+   "date": "2018-03-27",
+   "theme": "Digital, AI & media",
+   "series": "USA",
+   "level": "country",
+   "first": {
+    "delta": -0.11,
+    "lo": -0.195,
+    "hi": -0.04
+   },
+   "post": {
+    "delta": -0.09,
+    "lo": -0.155,
+    "hi": -0.035
+   }
+  },
+  {
+   "event": "COVID-19",
+   "date": "2020-03-11",
+   "theme": "Health & pandemic",
+   "series": "France",
+   "level": "country",
+   "first": {
+    "delta": 0.175,
+    "lo": 0.095,
+    "hi": 0.33
+   },
+   "post": {
+    "delta": 0.125,
+    "lo": 0.085,
+    "hi": 0.17
+   }
+  },
+  {
+   "event": "COVID-19",
+   "date": "2020-03-11",
+   "theme": "Health & pandemic",
+   "series": "National Assembly",
+   "level": "chamber",
+   "first": {
+    "delta": 0.235,
+    "lo": 0.14,
+    "hi": 0.37
+   },
+   "post": {
+    "delta": 0.148,
+    "lo": 0.092,
+    "hi": 0.205
+   }
+  },
+  {
+   "event": "COVID-19",
+   "date": "2020-03-11",
+   "theme": "Health & pandemic",
+   "series": "Senate",
+   "level": "chamber",
+   "first": {
+    "delta": 0.045,
+    "lo": -0.055,
+    "hi": 0.22
+   },
+   "post": {
+    "delta": 0.085,
+    "lo": 0.015,
+    "hi": 0.158
+   }
+  },
+  {
+   "event": "Brexit referendum",
+   "date": "2016-06-23",
+   "theme": "Europe & sovereignty",
+   "series": "UK",
+   "level": "country",
+   "first": {
+    "delta": -0.008,
+    "lo": -0.08,
+    "hi": 0.07
+   },
+   "post": {
+    "delta": -0.062,
+    "lo": -0.11,
+    "hi": -0.015
+   }
+  },
+  {
+   "event": "Brexit referendum",
+   "date": "2016-06-23",
+   "theme": "Europe & sovereignty",
+   "series": "France",
+   "level": "country",
+   "first": {
+    "delta": 0.007,
+    "lo": -0.08,
+    "hi": 0.1
+   },
+   "post": {
+    "delta": -0.022,
+    "lo": -0.068,
+    "hi": 0.025
+   }
+  },
+  {
+   "event": "Crimea annexation",
+   "date": "2014-03-18",
+   "theme": "Foreign affairs & defence",
+   "series": "National Assembly",
+   "level": "chamber",
+   "first": {
+    "delta": 0.073,
+    "lo": 0.017,
+    "hi": 0.165
+   },
+   "post": {
+    "delta": -0.02,
+    "lo": -0.062,
+    "hi": 0.03
+   }
+  },
+  {
+   "event": "Crimea annexation",
+   "date": "2014-03-18",
+   "theme": "Foreign affairs & defence",
+   "series": "Senate",
+   "level": "chamber",
+   "first": {
+    "delta": -0.12,
+    "lo": -0.195,
+    "hi": -0.043
+   },
+   "post": {
+    "delta": -0.025,
+    "lo": -0.088,
+    "hi": 0.037
+   }
+  }
+ ]
+}

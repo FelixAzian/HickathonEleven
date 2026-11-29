@@ -1,0 +1,179 @@
+{
+ "source": "digitised",
+ "note": "APPROXIMATE: values read off Lou's figure (pitch version). Replace with the exact export: python topics/17_build_site.py --lou-results <Lou's results/ folder>.",
+ "classical": {
+  "x_label": "PC1",
+  "x_var": 0.1116,
+  "y_label": "PC2",
+  "y_var": 0.0728,
+  "features": [
+   [
+    "nrc_D_mean",
+    -0.23,
+    0.85
+   ],
+   [
+    "nrc_D_median",
+    -0.08,
+    0.82
+   ],
+   [
+    "nrc_D_q10",
+    0.22,
+    0.79
+   ],
+   [
+    "nrc_D_min",
+    0.59,
+    0.6
+   ],
+   [
+    "nrc_A_min",
+    0.64,
+    0.46
+   ],
+   [
+    "nrc_V_min",
+    0.68,
+    0.42
+   ],
+   [
+    "nrc_D_q90",
+    -0.61,
+    0.53
+   ],
+   [
+    "nrc_V_q90",
+    -0.74,
+    0.37
+   ],
+   [
+    "nrc_D_max",
+    -0.73,
+    0.29
+   ],
+   [
+    "nrc_V_max",
+    -0.79,
+    0.16
+   ],
+   [
+    "ctx_valence_abs_neutral_q90",
+    -0.84,
+    0.15
+   ],
+   [
+    "nrc_A_max",
+    -0.84,
+    0.01
+   ],
+   [
+    "nrc_V_std",
+    -0.82,
+    -0.03
+   ],
+   [
+    "ctx_emotional_run_max",
+    -0.78,
+    -0.1
+   ],
+   [
+    "nrc_A_std",
+    -0.79,
+    -0.14
+   ]
+  ]
+ },
+ "aligned": {
+  "x_label": "V3 Anger Score",
+  "x_var": 0.0407,
+  "y_label": "Uncorrelated complementary axis",
+  "y_var": 0.1037,
+  "features": [
+   [
+    "nrc_V_min",
+    -0.48,
+    0.56
+   ],
+   [
+    "nrc_V_q10",
+    -0.63,
+    0.14
+   ],
+   [
+    "nrc_A_fraction_below_040",
+    -0.37,
+    0.03
+   ],
+   [
+    "nrc_V_median",
+    -0.53,
+    -0.18
+   ],
+   [
+    "nrc_V_mean",
+    -0.61,
+    -0.42
+   ],
+   [
+    "ctx_extreme_positive_fraction",
+    -0.38,
+    -0.41
+   ],
+   [
+    "ctx_extreme_negative_fraction",
+    0.68,
+    -0.01
+   ],
+   [
+    "ctx_negative_high_arousal_fraction",
+    0.73,
+    -0.06
+   ],
+   [
+    "nrc_V_fraction_below_040",
+    0.61,
+    -0.08
+   ],
+   [
+    "nrc_A_mean",
+    0.58,
+    -0.2
+   ],
+   [
+    "nrc_A_median",
+    0.5,
+    -0.27
+   ],
+   [
+    "ctx_high_arousal_fraction",
+    0.57,
+    -0.3
+   ],
+   [
+    "nrc_A_fraction_above_060",
+    0.57,
+    -0.31
+   ],
+   [
+    "nrc_A_q90",
+    0.53,
+    -0.58
+   ],
+   [
+    "nrc_A_max",
+    0.37,
+    -0.76
+   ]
+  ]
+ },
+ "v1_weights": {
+  "nrc_V_mean": -0.495,
+  "nrc_A_mean": 0.457,
+  "nrc_D_mean": 0.0,
+  "ctx_negative_high_arousal_fraction": 0.694,
+  "en_confrontation_density": 0.248,
+  "en_cooperation_density": -0.047
+ },
+ "v1_source": "exact (topics/data/check_10b.txt)"
+}

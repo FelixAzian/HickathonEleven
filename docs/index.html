@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parliament Tension Observatory</title>
+<meta name="description" content="What makes parliaments tense? An interactive look at 717,000 speeches from the French Assemblée and Sénat, the UK House of Commons and the US Congress. Hi!ckathon #7, group 11.">
+<link rel="stylesheet" href="style.css">
+<script>
+  try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">Tension <span>Observatory</span></a>
+    <nav aria-label="Sections">
+      <a href="#measure">0 · The score</a>
+      <a href="#topics">1 · Topics</a>
+      <a href="#events">2 · Events</a>
+      <a href="#memory">3 · Memory</a>
+      <a href="#ai">4 · AI</a>
+      <a href="#method">Method</a>
+    </nav>
+    <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch light or dark theme">◐</button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <p class="kicker">Hi!ckathon #7 · AI &amp; Democracy · Group 11</p>
+    <h1>What makes parliament raise its voice?</h1>
+    <p class="lede">Parliament is where democracy argues. We scored the tension of every speech in four parliaments
+      and asked what drives it: the topic, the news, or the arrival of generative AI. Pick a parliament, a topic or an event
+      below and see for yourself.</p>
+    <div class="stats">
+      <div class="stat"><b>717,365</b><span>speeches of 20+ words, procedural formulas removed</span></div>
+      <div class="stat"><b>4</b><span>chambers: Assemblée nationale, Sénat, House of Commons, US Congress</span></div>
+      <div class="stat"><b>10</b><span>policy topics, from the team's bilingual dictionary</span></div>
+      <div class="stat"><b>1</b><span>Anger Score, built without labels and checked against real protests</span></div>
+    </div>
+    <ul class="takeaways">
+      <li><a href="#topics"><b>Topics</b>The topic sets the tension: <span class="num">80%</span> of the differences, against 12% for the country.</a></li>
+      <li><a href="#events"><b>Events</b>Shocks change the tone case by case, not by default.</a></li>
+      <li><a href="#memory"><b>Memory</b>Parliament's attention halves in about two months, as fast as the news.</a></li>
+      <li><a href="#ai"><b>AI</b>No visible break after ChatGPT in a long-running debate.</a></li>
+    </ul>
+  </div>
+
+  <!-- 0. THE MEASURE -->
+  <section class="chapter" id="measure">
+    <div class="wrap">
+      <p class="kicker">0 · The measure</p>
+      <h2>An Anger Score anchored to a clear meaning</h2>
+      <p class="lede">Nobody labelled anger in these speeches, so we built a score. A plain principal component analysis
+        finds the main axis of variation, but that axis has no emotional meaning. Lou's aligned PCA keeps as much variance as
+        possible <em>while staying correlated at least 0.95 with a sign-constrained core</em>: negative valence, high arousal and
+        confrontation on one side, positive valence on the other.</p>
+
+      <div class="two">
+        <div class="card">
+          <div class="controls">
+            <div class="ctl"><span class="lab">View</span>
+              <div class="seg" id="pca-view">
+                <button type="button" data-v="aligned" aria-pressed="true">Anger Score (V3)</button>
+                <button type="button" data-v="classical" aria-pressed="false">Classical PCA</button>
+              </div>
+            </div>
+            <div class="ctl"><span class="lab">Family</span>
+              <div class="chips" id="pca-family"></div>
+            </div>
+          </div>
+          <div class="chart" id="pca-chart"></div>
+          <p class="note" id="pca-note"></p>
+        </div>
+
+        <div>
+          <div class="card recipe">
+            <h3>The core recipe (V1)</h3>
+            <p class="sub">Weights of the 6 standardised features, with imposed signs. V3 extends it to the other emotion features.</p>
+            <div id="recipe"></div>
+          </div>
+          <div class="card">
+            <h3>Does it match the chamber?</h3>
+            <p class="sub">Assemblée nationale: share of speeches followed by protests or exclamations in the transcript.</p>
+            <div style="display:flex;gap:24px;align-items:flex-end;flex-wrap:wrap">
+              <div><div class="big">0.95%</div><span class="annot" style="font-size:13px">calmest fifth of speeches</span></div>
+              <div style="font-size:26px;color:var(--ink-3)">→</div>
+              <div><div class="big" style="color:var(--accent)">1.77%</div><span class="annot" style="font-size:13px">tensest fifth</span></div>
+            </div>
+            <p class="note">The rate rises steadily across the five quintiles. Checked on the 6-feature version (V1); V3 correlates ≥ 0.95 with it.</p>
+          </div>
+        </div>
+      </div>
+      <p class="callout"><b>What it is, and is not.</b> A lexical index of political tension, unsupervised. It is not a probability
+        of anger and no human labelled it. Other intense negative emotions can score high too.</p>
+    </div>
+  </section>
+
+  <!-- 1. TOPICS -->
+  <section class="chapter" id="topics">
+    <div class="wrap">
+      <p class="kicker">1 · Topics</p>
+      <h2>Two topics raise the tension in every parliament</h2>
+      <p class="lede">Each dot compares the speeches on one topic with the average speech <em>of the same parliament</em>, so
+        languages and house styles cancel out. Foreign affairs and immigration are the tensest everywhere. The US Congress is
+        the tensest of the three countries on almost every topic.</p>
+      <div class="card">
+        <div class="controls">
+          <div class="ctl"><span class="lab">Measure</span>
+            <div class="seg" id="top-metric">
+              <button type="button" data-v="tension" aria-pressed="true">Tension</button>
+              <button type="button" data-v="valence" aria-pressed="false">Valence</button>
+              <button type="button" data-v="arousal" aria-pressed="false">Arousal</button>
+              <button type="button" data-v="intensity" aria-pressed="false">Intensity</button>
+            </div>
+          </div>
+          <div class="ctl"><span class="lab">Group by</span>
+            <div class="seg" id="top-level">
+              <button type="button" data-v="country" aria-pressed="true">Country</button>
+              <button type="button" data-v="parliament" aria-pressed="false">Chamber</button>
+            </div>
+          </div>
+          <div class="ctl"><span class="lab">Show</span><div class="chips" id="top-series"></div></div>
+          <label class="toggle"><input type="checkbox" id="top-ci"> 95% intervals</label>
+        </div>
+        <div class="chart" id="topics-chart"></div>
+        <p class="note" id="topics-note"></p>
+      </div>
+      <p class="callout"><b>80%</b> of the variance of tension across topic × parliament cells comes from the topic,
+        <b>12%</b> from the parliament. Part of the gap between topics comes from each topic's own vocabulary ("war", "border"):
+        a check without topic words weakens the ranking in the Commons.</p>
+    </div>
+  </section>
+
+  <!-- 2. EVENTS -->
+  <section class="chapter" id="events">
+    <div class="wrap">
+      <p class="kicker">2 · Events</p>
+      <h2>Shocks change the tone case by case, not by default</h2>
+      <p class="lede">Change in the Anger Score after major political events, compared with the period just before.
+        Covid raised tension in France immediately and for months. Cambridge Analytica raised it in the UK and France, not in
+        the US. Brexit did not raise it in the Commons.</p>
+      <div class="card">
+        <div class="controls">
+          <div class="ctl"><span class="lab">Window</span>
+            <div class="seg" id="ev-window">
+              <button type="button" data-v="first" aria-pressed="true">First 30 days</button>
+              <button type="button" data-v="post" aria-pressed="false">Up to 180 days</button>
+            </div>
+          </div>
+          <div class="ctl"><label for="ev-event">Event</label><select id="ev-event"></select></div>
+          <div class="ctl"><span class="lab">Show</span>
+            <div class="seg" id="ev-level">
+              <button type="button" data-v="all" aria-pressed="true">All</button>
+              <button type="button" data-v="country" aria-pressed="false">Countries</button>
+              <button type="button" data-v="chamber" aria-pressed="false">French chambers</button>
+            </div>
+          </div>
+        </div>
+        <div class="chart" id="events-chart"></div>
+        <div class="legend" id="events-legend"></div>
+        <p class="note" id="events-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MEMORY -->
+  <section class="chapter" id="memory">
+    <div class="wrap">
+      <p class="kicker">3 · Memory</p>
+      <h2>Parliament reacts with the news, and forgets as fast</h2>
+      <p class="lede">We followed 17 press-attention peaks in France and the US (2017–2024) and tracked three audiences:
+        press coverage, citizens' Google searches and parliamentary speeches on the topic. Parliament reacts at the same time,
+        but its attention halves in about <b>two months</b>.</p>
+      <div class="card">
+        <div class="controls">
+          <div class="ctl"><span class="lab">Show</span><div class="chips" id="mem-actors"></div></div>
+          <label class="toggle"><input type="checkbox" id="mem-band" checked> ±1 standard error</label>
+        </div>
+        <div class="chart" id="memory-chart"></div>
+        <p class="note">0 = attention 2 to 6 months before the peak, 1 = each audience's own peak. Curves smoothed over 3 months.
+          Half-life = months after the audience's own peak until attention falls below 0.5.</p>
+      </div>
+      <div class="card">
+        <h3>Explore the peaks one by one</h3>
+        <p class="sub">Months until attention halves, by audience. "No reaction" = no peak of its own around the press peak.</p>
+        <div class="controls">
+          <div class="ctl"><label for="mem-country">Country</label><select id="mem-country"></select></div>
+          <div class="ctl"><label for="mem-topic">Topic</label><select id="mem-topic"></select></div>
+        </div>
+        <div class="table-scroll"><table id="mem-table"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. AI -->
+  <section class="chapter" id="ai">
+    <div class="wrap">
+      <p class="kicker">4 · Generative AI</p>
+      <h2>After ChatGPT, no visible break in the tone</h2>
+      <p class="lede">Is generative AI already changing how senators speak? We took a debate that keeps coming back,
+        agriculture in the French Senate, from 2010 to 2026. Tension rises with the farm protests of 2014 and 2024, not with
+        ChatGPT. In 2025 agriculture took up more speaking time than ever, yet the tone was calmer:
+        <b>how much we talk and how tense we talk are two different things</b>.</p>
+      <div class="card">
+        <div class="controls">
+          <div class="ctl"><span class="lab">Show</span><div class="chips" id="ag-series"></div></div>
+          <label class="toggle"><input type="checkbox" id="ag-ci" checked> 95% intervals</label>
+          <label class="toggle"><input type="checkbox" id="ag-marks" checked> events</label>
+          <div class="ctl"><label for="ag-from">From</label><select id="ag-from"></select>
+            <label for="ag-to">to</label><select id="ag-to"></select></div>
+        </div>
+        <h3>Mean Anger Score per year</h3>
+        <div class="chart" id="ag-chart"></div>
+        <div class="controls" style="margin-top:22px">
+          <h3 style="margin:0">Place of agriculture in Senate debates</h3>
+          <div class="seg" id="ag-volume">
+            <button type="button" data-v="n" aria-pressed="true">Number of speeches</button>
+            <button type="button" data-v="share" aria-pressed="false">Share of all speeches</button>
+          </div>
+        </div>
+        <div class="chart" id="ag-vol-chart"></div>
+        <p class="note" id="ag-note"></p>
+      </div>
+      <p class="callout"><b>What this does not show.</b> We do not observe who uses AI to write speeches, and this is one topic
+        in one chamber. "No visible break" is not "no effect".</p>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="chapter method" id="method">
+    <div class="wrap">
+      <p class="kicker">Method &amp; limits</p>
+      <h2>How we did it, and what to keep in mind</h2>
+      <div class="two">
+        <div class="card">
+          <h3>Pipeline</h3>
+          <ul>
+            <li><b>Corpus.</b> 717,365 speeches of 20+ words from the competition data (Assemblée, Sénat, Commons, Congress), procedural formulas removed.</li>
+            <li><b>Emotion features.</b> NRC valence–arousal–dominance lexicon and contextual features provided with the data. Valence validated on EmoBank at document level (r = 0.83).</li>
+            <li><b>Anger Score.</b> Sign-constrained PCA on 6 features (V1), extended to the other emotion features with a ≥ 0.95 correlation constraint (V3). Standardisation fitted on a reference period only.</li>
+            <li><b>Topics.</b> Team dictionary, 10 themes in French and English; a speech belongs to a theme with ≥ 2 hits including ≥ 1 unambiguous term.</li>
+            <li><b>Public attention.</b> GDELT press coverage and Google Trends searches, monthly.</li>
+            <li><b>Uncertainty.</b> Bootstrap by sitting day (events, agriculture), standard errors (topics, memory).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Limits</h3>
+          <ul>
+            <li>All scores are lexical: they measure words, not tone of voice or intent.</li>
+            <li>Raw levels are never compared across languages; everything is relative to the same parliament.</li>
+            <li>Topic precision is not yet fully audited.</li>
+            <li>Event results are descriptive case studies, without multiplicity correction, not causal effects.</li>
+            <li>Protest stage directions exist only in the Assemblée transcripts.</li>
+          </ul>
+          <p class="note" id="data-status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Hi!ckathon #7, Hi! PARIS (HEC Paris × Institut Polytechnique de Paris) · Group 11 ·
+    Aggregated results only: no speech text is published on this page. Code under LGPL v3.
+  </div>
+</footer>
+
+<div class="tooltip" id="tip" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

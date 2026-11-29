@@ -1,0 +1,361 @@
+{
+ "source": "digitised",
+ "note": "APPROXIMATE: values read off Lou's figure (pitch version). Replace with the exact export: python topics/17_build_site.py --lou-results <Lou's results/ folder>.",
+ "description": "French Senate, mean V3 Anger Score per year (2026 partial). Agriculture = speeches matched by Lou's agriculture lexicon. Years with < 30 agricultural speeches are not shown. 95% date-cluster bootstrap CIs.",
+ "markers": [
+  {
+   "date": 2014.0,
+   "label": "2014 farm protests"
+  },
+  {
+   "date": 2022.92,
+   "label": "ChatGPT release"
+  },
+  {
+   "date": 2024.05,
+   "label": "2024 farm protests"
+  },
+  {
+   "date": 2026.0,
+   "label": "2026 farm protests"
+  }
+ ],
+ "years": [
+  {
+   "year": 2010,
+   "agriculture": {
+    "mean": -0.03,
+    "lo": -0.1,
+    "hi": 0.085
+   },
+   "other": {
+    "mean": 0.048,
+    "lo": 0.02,
+    "hi": 0.076
+   },
+   "all": {
+    "mean": 0.04,
+    "lo": 0.014,
+    "hi": 0.066
+   },
+   "n_agri": 150,
+   "agri_share": 0.036000000000000004
+  },
+  {
+   "year": 2011,
+   "agriculture": {
+    "mean": 0.075,
+    "lo": -0.04,
+    "hi": 0.18
+   },
+   "other": {
+    "mean": 0.08,
+    "lo": 0.052,
+    "hi": 0.108
+   },
+   "all": {
+    "mean": 0.078,
+    "lo": 0.052,
+    "hi": 0.104
+   },
+   "n_agri": 40,
+   "agri_share": 0.01
+  },
+  {
+   "year": 2012,
+   "agriculture": null,
+   "other": {
+    "mean": 0.085,
+    "lo": 0.057,
+    "hi": 0.113
+   },
+   "all": {
+    "mean": 0.082,
+    "lo": 0.056,
+    "hi": 0.108
+   },
+   "n_agri": 22,
+   "agri_share": 0.009000000000000001
+  },
+  {
+   "year": 2013,
+   "agriculture": {
+    "mean": -0.058,
+    "lo": -0.185,
+    "hi": 0.11
+   },
+   "other": {
+    "mean": 0.02,
+    "lo": -0.008,
+    "hi": 0.048
+   },
+   "all": {
+    "mean": 0.018,
+    "lo": -0.008,
+    "hi": 0.044
+   },
+   "n_agri": 55,
+   "agri_share": 0.015
+  },
+  {
+   "year": 2014,
+   "agriculture": {
+    "mean": -0.125,
+    "lo": -0.21,
+    "hi": -0.04
+   },
+   "other": {
+    "mean": 0.0,
+    "lo": -0.028,
+    "hi": 0.028
+   },
+   "all": {
+    "mean": -0.008,
+    "lo": -0.034,
+    "hi": 0.018
+   },
+   "n_agri": 200,
+   "agri_share": 0.067
+  },
+  {
+   "year": 2015,
+   "agriculture": {
+    "mean": 0.065,
+    "lo": -0.03,
+    "hi": 0.155
+   },
+   "other": {
+    "mean": 0.015,
+    "lo": -0.013,
+    "hi": 0.043
+   },
+   "all": {
+    "mean": 0.013,
+    "lo": -0.013,
+    "hi": 0.039
+   },
+   "n_agri": 98,
+   "agri_share": 0.027000000000000003
+  },
+  {
+   "year": 2016,
+   "agriculture": {
+    "mean": 0.012,
+    "lo": -0.045,
+    "hi": 0.08
+   },
+   "other": {
+    "mean": 0.035,
+    "lo": 0.007,
+    "hi": 0.063
+   },
+   "all": {
+    "mean": 0.035,
+    "lo": 0.009,
+    "hi": 0.061
+   },
+   "n_agri": 150,
+   "agri_share": 0.049
+  },
+  {
+   "year": 2017,
+   "agriculture": {
+    "mean": 0.105,
+    "lo": -0.005,
+    "hi": 0.205
+   },
+   "other": {
+    "mean": 0.055,
+    "lo": 0.027,
+    "hi": 0.083
+   },
+   "all": {
+    "mean": 0.055,
+    "lo": 0.029,
+    "hi": 0.081
+   },
+   "n_agri": 57,
+   "agri_share": 0.036000000000000004
+  },
+  {
+   "year": 2018,
+   "agriculture": {
+    "mean": 0.057,
+    "lo": 0.0,
+    "hi": 0.14
+   },
+   "other": {
+    "mean": 0.058,
+    "lo": 0.03,
+    "hi": 0.086
+   },
+   "all": {
+    "mean": 0.057,
+    "lo": 0.031,
+    "hi": 0.083
+   },
+   "n_agri": 175,
+   "agri_share": 0.052000000000000005
+  },
+  {
+   "year": 2019,
+   "agriculture": {
+    "mean": 0.077,
+    "lo": -0.035,
+    "hi": 0.185
+   },
+   "other": {
+    "mean": 0.03,
+    "lo": 0.002,
+    "hi": 0.058
+   },
+   "all": {
+    "mean": 0.03,
+    "lo": 0.004,
+    "hi": 0.056
+   },
+   "n_agri": 100,
+   "agri_share": 0.026000000000000002
+  },
+  {
+   "year": 2020,
+   "agriculture": {
+    "mean": 0.088,
+    "lo": -0.03,
+    "hi": 0.225
+   },
+   "other": {
+    "mean": 0.12,
+    "lo": 0.092,
+    "hi": 0.148
+   },
+   "all": {
+    "mean": 0.115,
+    "lo": 0.089,
+    "hi": 0.141
+   },
+   "n_agri": 122,
+   "agri_share": 0.047
+  },
+  {
+   "year": 2021,
+   "agriculture": {
+    "mean": 0.017,
+    "lo": -0.065,
+    "hi": 0.125
+   },
+   "other": {
+    "mean": 0.07,
+    "lo": 0.042,
+    "hi": 0.098
+   },
+   "all": {
+    "mean": 0.065,
+    "lo": 0.039,
+    "hi": 0.091
+   },
+   "n_agri": 158,
+   "agri_share": 0.045
+  },
+  {
+   "year": 2022,
+   "agriculture": {
+    "mean": 0.05,
+    "lo": -0.065,
+    "hi": 0.215
+   },
+   "other": {
+    "mean": 0.1,
+    "lo": 0.072,
+    "hi": 0.128
+   },
+   "all": {
+    "mean": 0.098,
+    "lo": 0.072,
+    "hi": 0.124
+   },
+   "n_agri": 104,
+   "agri_share": 0.040999999999999995
+  },
+  {
+   "year": 2023,
+   "agriculture": {
+    "mean": -0.013,
+    "lo": -0.11,
+    "hi": 0.08
+   },
+   "other": {
+    "mean": 0.075,
+    "lo": 0.047,
+    "hi": 0.103
+   },
+   "all": {
+    "mean": 0.07,
+    "lo": 0.044,
+    "hi": 0.096
+   },
+   "n_agri": 143,
+   "agri_share": 0.036000000000000004
+  },
+  {
+   "year": 2024,
+   "agriculture": {
+    "mean": 0.178,
+    "lo": 0.04,
+    "hi": 0.31
+   },
+   "other": {
+    "mean": 0.09,
+    "lo": 0.062,
+    "hi": 0.118
+   },
+   "all": {
+    "mean": 0.09,
+    "lo": 0.064,
+    "hi": 0.116
+   },
+   "n_agri": 97,
+   "agri_share": 0.042
+  },
+  {
+   "year": 2025,
+   "agriculture": {
+    "mean": -0.075,
+    "lo": -0.155,
+    "hi": 0.0
+   },
+   "other": {
+    "mean": 0.055,
+    "lo": 0.027,
+    "hi": 0.083
+   },
+   "all": {
+    "mean": 0.04,
+    "lo": 0.014,
+    "hi": 0.066
+   },
+   "n_agri": 310,
+   "agri_share": 0.079
+  },
+  {
+   "year": 2026,
+   "agriculture": {
+    "mean": 0.13,
+    "lo": -0.04,
+    "hi": 0.3
+   },
+   "other": {
+    "mean": 0.088,
+    "lo": 0.06,
+    "hi": 0.116
+   },
+   "all": {
+    "mean": 0.085,
+    "lo": 0.059,
+    "hi": 0.111
+   },
+   "n_agri": 30,
+   "agri_share": 0.022000000000000002
+  }
+ ]
+}
