@@ -34,7 +34,9 @@ spec = importlib.util.spec_from_file_location("themes", ROOT / "10_themes.py")
 T = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(T)
 
-DIMS = {"V": "nrc_V_mean", "A": "ctx_high_arousal_fraction", "I": "nrc_V_mean_abs_neutral"}
+DIMS = {"V": "nrc_V_mean", "A": "ctx_high_arousal_fraction", "I": "nrc_V_mean_abs_neutral",
+        "T": "tension_v3",    # T = Lou's final Anger Score V3 (10d_tension_v3.py)
+        "T1": "tension_cpca"}  # T1 = her 6-feature V1 (10b_tension.py), kept for comparison
 LAB = {"assemblee": "Assemblée", "senat": "Sénat", "uk_commons": "Communes", "us_congress": "Congrès"}
 rng = np.random.default_rng(0)
 
@@ -66,6 +68,7 @@ def theme_means(d, th, zc):
 
 def main() -> None:
     d = pd.read_csv(DATA / "corpus_themes.csv", parse_dates=["date"])
+    d = d.merge(pd.read_csv(DATA / "tension.csv", usecols=["id", "tension_cpca", "tension_v3"]), on="id", how="left")
     th = [c for c in d if c.startswith("th_")]
     names = theme_names(th)
     d["year"] = d["date"].dt.year
@@ -121,11 +124,14 @@ def main() -> None:
         se = np.sqrt(p * (1 - p) / len(x))
         ch.append({"theme": t, "name": names[t], "n": len(x), "chahut": p, "lo": p - 1.96 * se, "hi": p + 1.96 * se,
                    "ratio": p / base, "applause": x["applause"].mean(),
-                   "zV": x["zV"].mean(), "zA": x["zA"].mean(), "zI": x["zI"].mean()})
+                   "zV": x["zV"].mean(), "zA": x["zA"].mean(), "zI": x["zI"].mean(), "zT": x["zT"].mean()})
     ch = pd.DataFrame(ch).sort_values("ratio")
     ch.to_csv(DATA / "chahut_theme.csv", index=False)
     rV, pV = spearmanr(ch["ratio"], ch["zV"])
     rA, pA = spearmanr(ch["ratio"], ch["zA"])
+    rT, pT = spearmanr(ch["ratio"], ch["zT"])
+    qt = pd.qcut(an["zT"].rank(method="first"), 5, labels=False)
+    by_qt = an.groupby(qt)["chahut"].mean()
     # speech-level: is chahut more likely in lexically negative / aroused speeches?
     q = pd.qcut(an["zV"], 5, labels=False)
     by_q = an.groupby(q)["chahut"].mean()
@@ -133,7 +139,9 @@ def main() -> None:
     by_qa = an.groupby(qa)["chahut"].mean()
     lines += [f"P3 chahut base rate AN = {base:.4f} ({an['chahut'].sum():,} speeches)",
               ch[["name", "n", "chahut", "ratio", "applause", "zV", "zA"]].round(4).to_string(index=False),
-              f"theme-level Spearman chahut ratio vs zV: {rV:+.2f} (p={pV:.3f}); vs zA: {rA:+.2f} (p={pA:.3f})",
+              f"theme-level Spearman chahut ratio vs zV: {rV:+.2f} (p={pV:.3f}); vs zA: {rA:+.2f} (p={pA:.3f}); "
+              f"vs Lou tension zT: {rT:+.2f} (p={pT:.3f})",
+              "speech-level chahut rate by Lou tension quintile (1=calmest): " + " ".join(f"{v:.4f}" for v in by_qt),
               "speech-level chahut rate by valence quintile (1=most negative): " + " ".join(f"{v:.4f}" for v in by_q),
               "speech-level chahut rate by arousal quintile (1=calmest): " + " ".join(f"{v:.4f}" for v in by_qa), ""]
 
@@ -145,7 +153,7 @@ def main() -> None:
     for src in ("uk_commons", "us_congress"):
         g = d[d.source == src]
         ref = g.sample(min(8000, len(g)), random_state=0)
-        sref = nrc.score_frame(txt.loc[ref["id"]].tolist())
+        sref = nrc.score_frame(txt.loc[ref["id"]])
         mu, sd = sref["V"].mean(), sref["V"].std()
         for t in th:
             x = g[g[t]]
@@ -154,7 +162,8 @@ def main() -> None:
             x = x.sample(min(2500, len(x)), random_state=0)
             code = [k for k in dic if k.startswith(t[3:])][0]
             words = {w.lower() for term, _ in dic[code]["en"] for w in re.findall(r"[A-Za-z]+", term)}
-            texts = txt.loc[x["id"]].tolist()
+            words = re.compile("(?:" + "|".join(sorted(map(re.escape, words))) + r")(?:s|es)?", re.I)
+            texts = txt.loc[x["id"]]
             full = nrc.score_frame(texts)["V"]
             excl = nrc.score_frame(texts, exclude=words)["V"]
             lx.append({"source": src, "name": names[t], "zV_full": (full.mean() - mu) / sd,

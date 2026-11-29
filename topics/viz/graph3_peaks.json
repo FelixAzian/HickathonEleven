@@ -1,0 +1,59 @@
+{
+ "description": "Difference in the 10% months with the highest public attention vs other months, within each parliament x topic pair (SD units). Placebo band = 95% of 500 time shifts.",
+ "results": [
+  {
+   "public": "press_att",
+   "parl_var": "emo_intensity_z",
+   "diff_sd": -0.1447,
+   "n_pairs": 12,
+   "p_shift": 0.376,
+   "null_lo": -0.247,
+   "null_hi": 0.3403
+  },
+  {
+   "public": "press_att",
+   "parl_var": "emo_valence_z",
+   "diff_sd": -0.2944,
+   "n_pairs": 12,
+   "p_shift": 0.142,
+   "null_lo": -0.2858,
+   "null_hi": 0.4291
+  },
+  {
+   "public": "press_att",
+   "parl_var": "share_z",
+   "diff_sd": 0.979,
+   "n_pairs": 13,
+   "p_shift": 0.0,
+   "null_lo": -0.3509,
+   "null_hi": 0.0594
+  },
+  {
+   "public": "trends",
+   "parl_var": "emo_intensity_z",
+   "diff_sd": 0.1921,
+   "n_pairs": 13,
+   "p_shift": 0.104,
+   "null_lo": -0.2668,
+   "null_hi": 0.1954
+  },
+  {
+   "public": "trends",
+   "parl_var": "emo_valence_z",
+   "diff_sd": -0.0983,
+   "n_pairs": 13,
+   "p_shift": 0.464,
+   "null_lo": -0.2563,
+   "null_hi": 0.2884
+  },
+  {
+   "public": "trends",
+   "parl_var": "share_z",
+   "diff_sd": 0.2997,
+   "n_pairs": 13,
+   "p_shift": 0.006,
+   "null_lo": -0.227,
+   "null_hi": 0.1923
+  }
+ ]
+}
