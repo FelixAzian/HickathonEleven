@@ -1,0 +1,51 @@
+event,date,source,n_before,n_after,active_days_before,active_days_after,feasible
+Mercosur,2025-12-18,assemblee,0,0,0,0,False
+Mercosur,2025-12-18,italy,0,0,0,0,False
+Mercosur,2025-12-18,senat,4214,965,40,19,True
+Mercosur,2025-12-18,uk_commons,0,0,0,0,False
+Mercosur,2025-12-18,us_congress,0,0,0,0,False
+Budget UK,2025-11-26,assemblee,0,0,0,0,False
+Budget UK,2025-11-26,italy,0,0,0,0,False
+Budget UK,2025-11-26,senat,1503,3237,22,30,True
+Budget UK,2025-11-26,uk_commons,0,0,0,0,False
+Budget UK,2025-11-26,us_congress,0,0,0,0,False
+Retraites,2025-11-12,assemblee,0,0,0,0,False
+Retraites,2025-11-12,italy,0,0,0,0,False
+Retraites,2025-11-12,senat,505,3893,12,35,True
+Retraites,2025-11-12,uk_commons,0,0,0,0,False
+Retraites,2025-11-12,us_congress,0,0,0,0,False
+Asile UK,2025-11-17,assemblee,0,0,0,0,False
+Asile UK,2025-11-17,italy,0,0,0,0,False
+Asile UK,2025-11-17,senat,685,3860,14,35,True
+Asile UK,2025-11-17,uk_commons,0,0,0,0,False
+Asile UK,2025-11-17,us_congress,0,0,0,0,False
+Groenland,2026-01-17,assemblee,0,0,0,0,False
+Groenland,2026-01-17,italy,0,0,0,0,False
+Groenland,2026-01-17,senat,3860,1071,35,19,True
+Groenland,2026-01-17,uk_commons,0,0,0,0,False
+Groenland,2026-01-17,us_congress,0,0,0,0,False
+COP30,2025-11-10,assemblee,0,0,0,0,False
+COP30,2025-11-10,italy,0,0,0,0,False
+COP30,2025-11-10,senat,505,3893,12,35,True
+COP30,2025-11-10,uk_commons,0,0,0,0,False
+COP30,2025-11-10,us_congress,0,0,0,0,False
+Grippe NHS,2025-12-11,assemblee,0,0,0,0,False
+Grippe NHS,2025-12-11,italy,0,0,0,0,False
+Grippe NHS,2025-12-11,senat,3752,1325,36,22,True
+Grippe NHS,2025-12-11,uk_commons,0,0,0,0,False
+Grippe NHS,2025-12-11,us_congress,0,0,0,0,False
+Referendum Italie,2026-03-22,assemblee,0,0,0,0,False
+Referendum Italie,2026-03-22,italy,0,0,0,0,False
+Referendum Italie,2026-03-22,senat,998,1182,17,24,True
+Referendum Italie,2026-03-22,uk_commons,0,0,0,0,False
+Referendum Italie,2026-03-22,us_congress,0,0,0,0,False
+Iran,2026-02-28,assemblee,0,0,0,0,False
+Iran,2026-02-28,italy,0,0,0,0,False
+Iran,2026-02-28,senat,1279,625,24,13,True
+Iran,2026-02-28,uk_commons,0,0,0,0,False
+Iran,2026-02-28,us_congress,0,0,0,0,False
+Grok,2026-01-12,assemblee,0,0,0,0,False
+Grok,2026-01-12,italy,0,0,0,0,False
+Grok,2026-01-12,senat,3806,1218,34,21,True
+Grok,2026-01-12,uk_commons,0,0,0,0,False
+Grok,2026-01-12,us_congress,0,0,0,0,False
