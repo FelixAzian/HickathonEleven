@@ -1,0 +1,35 @@
+﻿hypothese,resultat,chiffre,p,p_holm,p_placebo,robustesse,statut,note
+H1,Décomposition Assemblée nationale 2007-2011 → 2020-2024,ΔE = +0.0020 (+1.9%) ; composition +0.0003 ; intra-sujet +0.0017,,,,identité comptable vérifiée,appui,part intra-sujet = 87%
+H1,Décomposition Sénat 1996-2000 → 2022-2026,ΔE = +0.0004 (+0.4%) ; composition +0.0006 ; intra-sujet -0.0002,,,,identité comptable vérifiée,appui,part intra-sujet = -67%
+H1,Décomposition House of Commons 1988-1992 → 2015-2019,ΔE = +0.0017 (+1.5%) ; composition +0.0000 ; intra-sujet +0.0016,,,,identité comptable vérifiée,appui,part intra-sujet = 98%
+H1,Décomposition US Congress 1994-1998 → 2020-2024,ΔE = +0.0073 (+6.7%) ; composition +0.0010 ; intra-sujet +0.0063,,,,identité comptable vérifiée,titre,part intra-sujet = 87%
+H1,Tendance intra-sujet climat — Assemblée nationale,+0.46 ET/décennie (54 mois),0.0959,0.7422,,contrôle lexical impossible (FR),annexe/limite,secondary (topic precision < 80%)
+H1,Tendance intra-sujet europe — Assemblée nationale,+0.19 ET/décennie (91 mois),0.4281,1.0,,contrôle lexical impossible (FR),annexe/limite,secondary (topic precision < 80%)
+H1,Tendance intra-sujet sante — Assemblée nationale,+1.03 ET/décennie (76 mois),0.0001,0.0016,,contrôle lexical impossible (FR),titre,main
+H1,Tendance intra-sujet economie — Assemblée nationale,+0.15 ET/décennie (110 mois),0.2585,1.0,,contrôle lexical impossible (FR),annexe/limite,secondary (n.s. after Holm)
+H1,Tendance intra-sujet climat — Sénat,+0.59 ET/décennie (33 mois),0.0,0.0,,contrôle lexical impossible (FR),annexe/limite,secondary (topic precision < 80%)
+H1,Tendance intra-sujet sante — Sénat,+0.49 ET/décennie (65 mois),0.002,0.0223,,contrôle lexical impossible (FR),titre,main
+H1,Tendance intra-sujet economie — Sénat,-0.15 ET/décennie (108 mois),0.0928,0.7422,,contrôle lexical impossible (FR),annexe/limite,secondary (n.s. after Holm)
+H1,Tendance intra-sujet climat — House of Commons,+0.31 ET/décennie (37 mois),0.0121,0.1093,,sans mots du sujet: corr=0.95,annexe/limite,secondary (n.s. after Holm)
+H1,Tendance intra-sujet europe — House of Commons,-0.11 ET/décennie (182 mois),0.1964,1.0,,sans mots du sujet: corr=0.98,annexe/limite,secondary (n.s. after Holm)
+H1,Tendance intra-sujet sante — House of Commons,+0.01 ET/décennie (253 mois),0.9475,1.0,,sans mots du sujet: corr=0.88,annexe/limite,secondary (n.s. after Holm)
+H1,Tendance intra-sujet securite — House of Commons,+0.02 ET/décennie (194 mois),0.8756,1.0,,sans mots du sujet: corr=0.93,annexe/limite,secondary (n.s. after Holm)
+H1,Tendance intra-sujet economie — House of Commons,-0.26 ET/décennie (302 mois),0.0095,0.0945,,sans mots du sujet: corr=0.95,annexe/limite,secondary (n.s. after Holm)
+H1,Tendance intra-sujet climat — US Congress,-0.51 ET/décennie (28 mois),0.0,0.0001,,sans mots du sujet: corr=0.99,appui,main
+H1,Tendance intra-sujet sante — US Congress,+0.46 ET/décennie (263 mois),0.0,0.0,,sans mots du sujet: corr=0.97,titre,main
+H1,Tendance intra-sujet securite — US Congress,+0.08 ET/décennie (126 mois),0.43,1.0,,sans mots du sujet: corr=0.93,annexe/limite,secondary (n.s. after Holm)
+H1,Tendance intra-sujet economie — US Congress,+0.45 ET/décennie (277 mois),0.0,0.0,,sans mots du sujet: corr=0.98,appui,main
+H2,public->parl : trends_z → emo_intensity_z,"β = +0.008 ET, IC95 [-0.050 ; +0.067], n = 881",0.7822,1.0,0.848,même signe 3/4,appui,no effect
+H2,parl->public : emo_intensity_z → trends_z,"β = +0.052 ET, IC95 [-0.031 ; +0.135], n = 1264",0.2459,1.0,0.154,même signe 4/4,appui,no effect
+H2,public->parl : trends_z → share_z,"β = +0.036 ET, IC95 [-0.061 ; +0.134], n = 2468",0.4761,1.0,0.204,même signe 3/3,appui,no effect
+H2,parl->public : share_z → trends_z,"β = -0.004 ET, IC95 [-0.050 ; +0.043], n = 2466",0.8799,1.0,0.862,même signe 0/3,appui,no effect
+H3,public->parl : press_att_z → emo_intensity_z,"β = -0.113 ET, IC95 [-0.270 ; +0.045], n = 274",0.1891,1.0,0.082,même signe 3/3,appui,no effect
+H3,parl->public : emo_intensity_z → press_att_z,"β = -0.011 ET, IC95 [-0.197 ; +0.175], n = 401",0.913,1.0,0.91,même signe 2/4,appui,no effect
+H3,public->parl : press_att_z → share_z,"β = +0.175 ET, IC95 [+0.012 ; +0.337], n = 811",0.0569,0.6828,0.0,même signe 3/3,appui,no effect
+H3,parl->public : share_z → press_att_z,"β = +0.008 ET, IC95 [-0.070 ; +0.085], n = 809",0.8518,1.0,0.888,même signe 3/3,appui,no effect
+H3,public->parl : press_tone_z → emo_intensity_z,"β = +0.069 ET, IC95 [-0.096 ; +0.233], n = 274",0.4325,1.0,0.358,même signe 3/3,appui,no effect
+H3,parl->public : emo_intensity_z → press_tone_z,"β = -0.061 ET, IC95 [-0.186 ; +0.064], n = 401",0.3573,1.0,0.404,même signe 3/4,appui,no effect
+H3,public->parl : press_tone_z → share_z,"β = -0.032 ET, IC95 [-0.193 ; +0.129], n = 811",0.7046,1.0,0.6,même signe 2/3,appui,no effect
+H3,parl->public : share_z → press_tone_z,"β = +0.024 ET, IC95 [-0.072 ; +0.121], n = 809",0.6311,1.0,0.586,même signe 1/3,appui,no effect
+H4,Choc ChatGPT : part des discours IA,2 à 4 discours IA par trimestre et parlement,,,,porte de volume non franchie,annexe/limite,descriptif seulement (pré-enregistré)
+pilote,Pétitions UK 2015-2019 vs Communes (Granger),aucun test significatif après Holm,,,,,annexe/limite,opinion/RESULTS.md ; manque de puissance

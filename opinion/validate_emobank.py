@@ -33,9 +33,14 @@ def main() -> None:
     # Our analysis unit is a weekly MEAN over many texts: validate at the same level of
     # aggregation (documents with >= 10 sentences), where random word-level noise averages out.
     # NB: added after seeing the sentence-level result (protocol amendment, reported as such).
+    # Intensity (sign-free emotionality): human |V - 3| vs lexicon |V - 0.5| (topics study, step 3)
+    # same definition as the contest feature nrc_V_mean_abs_neutral: mean over words of |V - .5|
+    eb["I"], eb["nrc_I"] = (eb["V"] - 3).abs(), eb["nrc_V_abs_neutral"]
+    rows.append({"genre": "all", "dim": "I", "n": len(eb),
+                 "pearson": pearsonr(eb["nrc_I"], eb["I"])[0], "spearman": spearmanr(eb["nrc_I"], eb["I"])[0]})
     docs = (eb.groupby("document").filter(lambda d: len(d) >= 10)
-              .groupby("document")[["V", "A", "nrc_V", "nrc_A"]].mean())
-    for dim in ["V", "A"]:
+              .groupby("document")[["V", "A", "I", "nrc_V", "nrc_A", "nrc_I"]].mean())
+    for dim in ["V", "A", "I"]:
         rows.append({"genre": "documents>=10", "dim": dim, "n": len(docs),
                      "pearson": pearsonr(docs[f"nrc_{dim}"], docs[dim])[0],
                      "spearman": spearmanr(docs[f"nrc_{dim}"], docs[dim])[0]})
