@@ -6,6 +6,8 @@ Dépôt officiel du Hi!ckathon #7 : **TODO, ajouter le lien** (obligatoire si ce
 
 Licence : LGPL v3 (fichier `LICENSE`).
 
+**Site du projet : https://felixazian.github.io/HickathonEleven/** (dossier `docs/`, publié par GitHub Pages).
+
 ## Objectif
 
 Prédire deux cibles par discours parlementaire, `valence_chunks_weighted_mean` et `arousal_chunks_weighted_mean`, puis soumettre un CSV au format de `y_test_zero.csv` : `id, valence_chunks_weighted_mean, arousal_chunks_weighted_mean`.
@@ -22,6 +24,12 @@ src/models.py            Ridge (baseline) et LightGBM, à deux sorties
 src/evaluate.py          schémas de validation, métriques, journal des essais
 scripts/make_fake_train.py  faux train synthétique pour tester sans HFactory (à supprimer ensuite)
 experiments/experiments_log.csv  une ligne par essai ; colonne lb_score à remplir à la main
+
+topics/                  étude « sujet × émotion × public » (tâche 2), scripts numérotés dans l'ordre d'exécution
+topics/PREREG.md         pré-enregistrement ; topics/RESULTS.md : résultats et déviations
+topics/notes/            notes de travail et textes du pitch
+topics/viz/              agrégats exportés pour le site (aucun texte de discours)
+docs/                    site GitHub Pages ; docs/data.js est généré par topics/17_build_site.py
 ```
 
 Le prétraitement et le modèle sont dans un seul objet sklearn sauvegardé dans `models/model.joblib`. À l'inférence, rien n'est recalculé à la main : on recharge l'objet et on transforme.
