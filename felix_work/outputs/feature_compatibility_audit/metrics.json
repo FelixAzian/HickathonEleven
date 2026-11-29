@@ -1,0 +1,347 @@
+{
+  "excluded_count": 192,
+  "categories": {
+    "additional_implementation": 15,
+    "original_preprocessing_required": 109,
+    "embedding_resource_and_permission_required": 50,
+    "scientifically_justified_approximation": 18,
+    "not_reproducible_with_current_information": 0
+  },
+  "priority": {
+    "medium": 92,
+    "high": 71,
+    "low": 29
+  },
+  "training_probe": {
+    "duplicate_checked_rows": 869896,
+    "ctx_high_arousal_exact_duplicate_fraction": 1.0,
+    "nrc_probe": {
+      "uk_commons": {
+        "nrc_hit_count_log": {
+          "n": 60,
+          "mae": 0.03263864462208222,
+          "exact_fraction_1e-6": 0.36666666666666664
+        },
+        "nrc_word_coverage": {
+          "n": 60,
+          "mae": 0.020723683489836716,
+          "exact_fraction_1e-6": 0.36666666666666664
+        },
+        "nrc_V_mean": {
+          "n": 60,
+          "mae": 0.01106980047914657,
+          "exact_fraction_1e-6": 0.18333333333333332
+        },
+        "nrc_V_std": {
+          "n": 60,
+          "mae": 0.008781335657561774,
+          "exact_fraction_1e-6": 0.18333333333333332
+        },
+        "nrc_V_min": {
+          "n": 60,
+          "mae": 0.021150009706666664,
+          "exact_fraction_1e-6": 0.75
+        },
+        "nrc_V_max": {
+          "n": 60,
+          "mae": 0.009783347783333335,
+          "exact_fraction_1e-6": 0.85
+        },
+        "nrc_V_median": {
+          "n": 60,
+          "mae": 0.016691664483333323,
+          "exact_fraction_1e-6": 0.5833333333333334
+        },
+        "nrc_V_q10": {
+          "n": 60,
+          "mae": 0.03573167016666666,
+          "exact_fraction_1e-6": 0.26666666666666666
+        },
+        "nrc_V_q90": {
+          "n": 60,
+          "mae": 0.016595841666666687,
+          "exact_fraction_1e-6": 0.26666666666666666
+        },
+        "nrc_V_fraction_below_040": {
+          "n": 60,
+          "mae": 0.017045728570844583,
+          "exact_fraction_1e-6": 0.4166666666666667
+        },
+        "nrc_V_fraction_above_060": {
+          "n": 60,
+          "mae": 0.04311530890105293,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_V_mean_abs_neutral": {
+          "n": 60,
+          "mae": 0.009528496291441852,
+          "exact_fraction_1e-6": 0.18333333333333332
+        },
+        "nrc_A_mean": {
+          "n": 60,
+          "mae": 0.011910663101210162,
+          "exact_fraction_1e-6": 0.18333333333333332
+        },
+        "nrc_A_std": {
+          "n": 60,
+          "mae": 0.010354367937646927,
+          "exact_fraction_1e-6": 0.18333333333333332
+        },
+        "nrc_A_min": {
+          "n": 60,
+          "mae": 0.01836667093333333,
+          "exact_fraction_1e-6": 0.7833333333333333
+        },
+        "nrc_A_max": {
+          "n": 60,
+          "mae": 0.004908346566666666,
+          "exact_fraction_1e-6": 0.8
+        },
+        "nrc_A_median": {
+          "n": 60,
+          "mae": 0.015495835683333337,
+          "exact_fraction_1e-6": 0.5333333333333333
+        },
+        "nrc_A_q10": {
+          "n": 60,
+          "mae": 0.027149166749999995,
+          "exact_fraction_1e-6": 0.2
+        },
+        "nrc_A_q90": {
+          "n": 60,
+          "mae": 0.009451671966666688,
+          "exact_fraction_1e-6": 0.3333333333333333
+        },
+        "nrc_A_fraction_below_040": {
+          "n": 60,
+          "mae": 0.080752119205055,
+          "exact_fraction_1e-6": 0.2
+        },
+        "nrc_A_fraction_above_060": {
+          "n": 60,
+          "mae": 0.008391064324200647,
+          "exact_fraction_1e-6": 0.4
+        },
+        "nrc_A_mean_abs_neutral": {
+          "n": 60,
+          "mae": 0.010804627395468147,
+          "exact_fraction_1e-6": 0.18333333333333332
+        },
+        "nrc_D_mean": {
+          "n": 60,
+          "mae": 0.01097275208708975,
+          "exact_fraction_1e-6": 0.18333333333333332
+        },
+        "nrc_D_std": {
+          "n": 60,
+          "mae": 0.007404504800136844,
+          "exact_fraction_1e-6": 0.18333333333333332
+        },
+        "nrc_D_min": {
+          "n": 60,
+          "mae": 0.008266671001666665,
+          "exact_fraction_1e-6": 0.7333333333333333
+        },
+        "nrc_D_max": {
+          "n": 60,
+          "mae": 0.0055666781999999995,
+          "exact_fraction_1e-6": 0.8833333333333333
+        },
+        "nrc_D_median": {
+          "n": 60,
+          "mae": 0.009754170116666662,
+          "exact_fraction_1e-6": 0.6
+        },
+        "nrc_D_q10": {
+          "n": 60,
+          "mae": 0.03217166595,
+          "exact_fraction_1e-6": 0.21666666666666667
+        },
+        "nrc_D_q90": {
+          "n": 60,
+          "mae": 0.017248332766666687,
+          "exact_fraction_1e-6": 0.4
+        },
+        "nrc_D_fraction_below_040": {
+          "n": 60,
+          "mae": 0.031322873765073755,
+          "exact_fraction_1e-6": 0.3333333333333333
+        },
+        "nrc_D_fraction_above_060": {
+          "n": 60,
+          "mae": 0.019872547571293423,
+          "exact_fraction_1e-6": 0.3
+        },
+        "nrc_D_mean_abs_neutral": {
+          "n": 60,
+          "mae": 0.008258952414503501,
+          "exact_fraction_1e-6": 0.18333333333333332
+        }
+      },
+      "us_congress": {
+        "nrc_hit_count_log": {
+          "n": 60,
+          "mae": 0.016171653380987024,
+          "exact_fraction_1e-6": 0.5
+        },
+        "nrc_word_coverage": {
+          "n": 60,
+          "mae": 0.00924457873112699,
+          "exact_fraction_1e-6": 0.48333333333333334
+        },
+        "nrc_V_mean": {
+          "n": 60,
+          "mae": 0.005218734659833208,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_V_std": {
+          "n": 60,
+          "mae": 0.0030255012595806524,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_V_min": {
+          "n": 60,
+          "mae": 0.004316672109999999,
+          "exact_fraction_1e-6": 0.9
+        },
+        "nrc_V_max": {
+          "n": 60,
+          "mae": 0.0025666785500000084,
+          "exact_fraction_1e-6": 0.9166666666666666
+        },
+        "nrc_V_median": {
+          "n": 60,
+          "mae": 0.00833333716666667,
+          "exact_fraction_1e-6": 0.7
+        },
+        "nrc_V_q10": {
+          "n": 60,
+          "mae": 0.011948333816666663,
+          "exact_fraction_1e-6": 0.5166666666666667
+        },
+        "nrc_V_q90": {
+          "n": 60,
+          "mae": 0.010984177433333344,
+          "exact_fraction_1e-6": 0.5333333333333333
+        },
+        "nrc_V_fraction_below_040": {
+          "n": 60,
+          "mae": 0.006876993128734041,
+          "exact_fraction_1e-6": 0.55
+        },
+        "nrc_V_fraction_above_060": {
+          "n": 60,
+          "mae": 0.01854656126465323,
+          "exact_fraction_1e-6": 0.4166666666666667
+        },
+        "nrc_V_mean_abs_neutral": {
+          "n": 60,
+          "mae": 0.0038616527485744326,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_A_mean": {
+          "n": 60,
+          "mae": 0.004055350571509358,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_A_std": {
+          "n": 60,
+          "mae": 0.0038731724993267083,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_A_min": {
+          "n": 60,
+          "mae": 0.0029333407250000058,
+          "exact_fraction_1e-6": 0.95
+        },
+        "nrc_A_max": {
+          "n": 60,
+          "mae": 0.007708347616666676,
+          "exact_fraction_1e-6": 0.8833333333333333
+        },
+        "nrc_A_median": {
+          "n": 60,
+          "mae": 0.009695835183333336,
+          "exact_fraction_1e-6": 0.6833333333333333
+        },
+        "nrc_A_q10": {
+          "n": 60,
+          "mae": 0.007701671026666661,
+          "exact_fraction_1e-6": 0.4666666666666667
+        },
+        "nrc_A_q90": {
+          "n": 60,
+          "mae": 0.008615008483333356,
+          "exact_fraction_1e-6": 0.55
+        },
+        "nrc_A_fraction_below_040": {
+          "n": 60,
+          "mae": 0.02205196310188669,
+          "exact_fraction_1e-6": 0.38333333333333336
+        },
+        "nrc_A_fraction_above_060": {
+          "n": 60,
+          "mae": 0.006435373624258734,
+          "exact_fraction_1e-6": 0.48333333333333334
+        },
+        "nrc_A_mean_abs_neutral": {
+          "n": 60,
+          "mae": 0.0039251562206285345,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_D_mean": {
+          "n": 60,
+          "mae": 0.008636377165320962,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_D_std": {
+          "n": 60,
+          "mae": 0.004666460905109483,
+          "exact_fraction_1e-6": 0.23333333333333334
+        },
+        "nrc_D_min": {
+          "n": 60,
+          "mae": 0.006766673550000002,
+          "exact_fraction_1e-6": 0.8666666666666667
+        },
+        "nrc_D_max": {
+          "n": 60,
+          "mae": 0.003550019783333358,
+          "exact_fraction_1e-6": 0.9666666666666667
+        },
+        "nrc_D_median": {
+          "n": 60,
+          "mae": 0.010087506200000004,
+          "exact_fraction_1e-6": 0.6
+        },
+        "nrc_D_q10": {
+          "n": 60,
+          "mae": 0.017741668616666668,
+          "exact_fraction_1e-6": 0.4166666666666667
+        },
+        "nrc_D_q90": {
+          "n": 60,
+          "mae": 0.005935838550000013,
+          "exact_fraction_1e-6": 0.5333333333333333
+        },
+        "nrc_D_fraction_below_040": {
+          "n": 60,
+          "mae": 0.020450660429120426,
+          "exact_fraction_1e-6": 0.45
+        },
+        "nrc_D_fraction_above_060": {
+          "n": 60,
+          "mae": 0.028483541133561566,
+          "exact_fraction_1e-6": 0.36666666666666664
+        },
+        "nrc_D_mean_abs_neutral": {
+          "n": 60,
+          "mae": 0.006451749450633942,
+          "exact_fraction_1e-6": 0.23333333333333334
+        }
+      }
+    },
+    "probe_warning": "NRC probe uses original English clean_text and an approximate regex tokenizer; French rows need unavailable English translations."
+  },
+  "scope": "Competition TRAIN only; no test data, hidden targets or model training."
+}

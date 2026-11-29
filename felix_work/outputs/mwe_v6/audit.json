@@ -1,0 +1,32 @@
+{
+  "method": "v3 plus capped NRC VAD v2.1 multiword residual",
+  "strength": 0.25,
+  "residual_cap": 0.08,
+  "n_phrases": 10062,
+  "sources": {
+    "assemblee": {
+      "rows": 93203,
+      "mean_abs_valence_change": 0.0,
+      "valence_rank_correlation": 0.9999999999999998,
+      "mean_abs_raw_mwe_residual": 0.0
+    },
+    "senat": {
+      "rows": 93203,
+      "mean_abs_valence_change": 0.0,
+      "valence_rank_correlation": 0.9999999999999998,
+      "mean_abs_raw_mwe_residual": 0.0
+    },
+    "uk_commons": {
+      "rows": 93203,
+      "mean_abs_valence_change": 0.0023242585799679357,
+      "valence_rank_correlation": 0.9969844322607109,
+      "mean_abs_raw_mwe_residual": 0.011041210034401668
+    },
+    "us_congress": {
+      "rows": 93203,
+      "mean_abs_valence_change": 0.0021095153626215853,
+      "valence_rank_correlation": 0.9977621567584307,
+      "mean_abs_raw_mwe_residual": 0.008583332555230335
+    }
+  }
+}

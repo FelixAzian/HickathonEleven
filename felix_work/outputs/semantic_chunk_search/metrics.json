@@ -1,0 +1,468 @@
+{
+  "warning": "Targets are constructed EmoBank sentence averages, not challenge targets.",
+  "split": {
+    "train": 457,
+    "dev": 251,
+    "test": 231,
+    "test_source_documents": 27
+  },
+  "selected_ridge_alphas": {
+    "valence": 0.1,
+    "arousal": 1.0
+  },
+  "semantic_thresholds": {
+    "0.2": 0.03504743074948708,
+    "0.35": 0.12247231834643296,
+    "0.5": 0.218727548717348
+  },
+  "dev_chunk_statistics": {
+    "whole": {
+      "mean_chunks": 1.0,
+      "multi_chunk_fraction": 0.0
+    },
+    "fixed_60": {
+      "mean_chunks": 3.9203187250996017,
+      "multi_chunk_fraction": 0.796812749003984
+    },
+    "fixed_100": {
+      "mean_chunks": 2.553784860557769,
+      "multi_chunk_fraction": 0.6374501992031872
+    },
+    "sentence": {
+      "mean_chunks": 9.717131474103585,
+      "multi_chunk_fraction": 1.0
+    },
+    "semantic_q0.2_min20_max80": {
+      "mean_chunks": 3.8844621513944224,
+      "multi_chunk_fraction": 0.8127490039840638
+    },
+    "semantic_q0.2_min40_max100": {
+      "mean_chunks": 3.0278884462151394,
+      "multi_chunk_fraction": 0.7091633466135459
+    },
+    "semantic_q0.2_min40_max160": {
+      "mean_chunks": 2.2749003984063747,
+      "multi_chunk_fraction": 0.5896414342629482
+    },
+    "semantic_q0.35_min20_max80": {
+      "mean_chunks": 4.231075697211155,
+      "multi_chunk_fraction": 0.852589641434263
+    },
+    "semantic_q0.35_min40_max100": {
+      "mean_chunks": 3.195219123505976,
+      "multi_chunk_fraction": 0.749003984063745
+    },
+    "semantic_q0.35_min40_max160": {
+      "mean_chunks": 2.605577689243028,
+      "multi_chunk_fraction": 0.6613545816733067
+    },
+    "semantic_q0.5_min20_max80": {
+      "mean_chunks": 4.657370517928287,
+      "multi_chunk_fraction": 0.8725099601593626
+    },
+    "semantic_q0.5_min40_max100": {
+      "mean_chunks": 3.3745019920318726,
+      "multi_chunk_fraction": 0.7729083665338645
+    },
+    "semantic_q0.5_min40_max160": {
+      "mean_chunks": 2.8764940239043826,
+      "multi_chunk_fraction": 0.7131474103585658
+    }
+  },
+  "test_chunk_statistics": {
+    "whole": {
+      "mean_chunks": 1.0,
+      "multi_chunk_fraction": 0.0
+    },
+    "fixed_60": {
+      "mean_chunks": 3.6103896103896105,
+      "multi_chunk_fraction": 0.8138528138528138
+    },
+    "fixed_100": {
+      "mean_chunks": 2.393939393939394,
+      "multi_chunk_fraction": 0.6363636363636364
+    },
+    "sentence": {
+      "mean_chunks": 9.731601731601732,
+      "multi_chunk_fraction": 1.0
+    },
+    "semantic_q0.2_min20_max80": {
+      "mean_chunks": 3.645021645021645,
+      "multi_chunk_fraction": 0.8095238095238095
+    },
+    "semantic_q0.2_min40_max100": {
+      "mean_chunks": 2.8701298701298703,
+      "multi_chunk_fraction": 0.6926406926406926
+    },
+    "semantic_q0.2_min40_max160": {
+      "mean_chunks": 2.225108225108225,
+      "multi_chunk_fraction": 0.5930735930735931
+    },
+    "semantic_q0.35_min20_max80": {
+      "mean_chunks": 4.017316017316017,
+      "multi_chunk_fraction": 0.8354978354978355
+    },
+    "semantic_q0.35_min40_max100": {
+      "mean_chunks": 3.0476190476190474,
+      "multi_chunk_fraction": 0.7142857142857143
+    },
+    "semantic_q0.35_min40_max160": {
+      "mean_chunks": 2.5844155844155843,
+      "multi_chunk_fraction": 0.6363636363636364
+    },
+    "semantic_q0.5_min20_max80": {
+      "mean_chunks": 4.35064935064935,
+      "multi_chunk_fraction": 0.8398268398268398
+    },
+    "semantic_q0.5_min40_max100": {
+      "mean_chunks": 3.1515151515151514,
+      "multi_chunk_fraction": 0.7186147186147186
+    },
+    "semantic_q0.5_min40_max160": {
+      "mean_chunks": 2.8095238095238093,
+      "multi_chunk_fraction": 0.6666666666666666
+    }
+  },
+  "references": {
+    "tokens": {
+      "valence": {
+        "method": "semantic_q0.5_min20_max80_characters",
+        "dev_ccc": 0.554594447701447,
+        "test": {
+          "n": 231,
+          "ccc": 0.39142289133964775,
+          "pearson": 0.4140815859431724,
+          "mae": 0.04130228025775652,
+          "truth_mean": 0.48053165990968855,
+          "truth_std": 0.05275173051612893,
+          "pred_mean": 0.4953953703057524,
+          "pred_std": 0.0452901804595448
+        },
+        "whole_test": {
+          "n": 231,
+          "ccc": 0.425904623391093,
+          "pearson": 0.4415138111227977,
+          "mae": 0.049778779730251604,
+          "truth_mean": 0.48053165990968855,
+          "truth_std": 0.05275173051612893,
+          "pred_mean": 0.49192887033570215,
+          "pred_std": 0.06350626304074446
+        },
+        "fixed_60_tokens_test": {
+          "n": 231,
+          "ccc": 0.40460007716837126,
+          "pearson": 0.42244328211497884,
+          "mae": 0.041671575062008685,
+          "truth_mean": 0.48053165990968855,
+          "truth_std": 0.05275173051612893,
+          "pred_mean": 0.4950312522947042,
+          "pred_std": 0.04870499904486784
+        },
+        "vs_whole": {
+          "delta": -0.034481732051445224,
+          "ci_95": [
+            -0.07425032633136983,
+            0.008287022101001778
+          ],
+          "n_clusters": 27
+        },
+        "top_dev": [
+          {
+            "method": "semantic_q0.5_min20_max80_characters",
+            "ccc": 0.554594447701447
+          },
+          {
+            "method": "semantic_q0.5_min20_max80_words",
+            "ccc": 0.5538916135838919
+          },
+          {
+            "method": "sentence_intensity",
+            "ccc": 0.5532639957716453
+          },
+          {
+            "method": "semantic_q0.5_min40_max160_characters",
+            "ccc": 0.5518175247886257
+          },
+          {
+            "method": "semantic_q0.5_min40_max160_tokens",
+            "ccc": 0.5518022201500269
+          },
+          {
+            "method": "semantic_q0.5_min40_max160_words",
+            "ccc": 0.5517070514110153
+          },
+          {
+            "method": "semantic_q0.5_min40_max160_intensity",
+            "ccc": 0.5514831967302058
+          },
+          {
+            "method": "semantic_q0.5_min40_max100_characters",
+            "ccc": 0.5504794156918861
+          },
+          {
+            "method": "semantic_q0.35_min20_max80_characters",
+            "ccc": 0.5504272986015937
+          },
+          {
+            "method": "semantic_q0.5_min20_max80_tokens",
+            "ccc": 0.5503726127611689
+          }
+        ]
+      },
+      "arousal": {
+        "method": "semantic_q0.5_min40_max100_tokens",
+        "dev_ccc": 0.42069478581744113,
+        "test": {
+          "n": 231,
+          "ccc": 0.3380860437776401,
+          "pearson": 0.36020700936024513,
+          "mae": 0.026392869550807652,
+          "truth_mean": 0.5106431840926802,
+          "truth_std": 0.03492539999706695,
+          "pred_mean": 0.5151148948231954,
+          "pred_std": 0.0251753433170549
+        },
+        "whole_test": {
+          "n": 231,
+          "ccc": 0.35695801936610216,
+          "pearson": 0.37174924407752263,
+          "mae": 0.029675403120239287,
+          "truth_mean": 0.5106431840926802,
+          "truth_std": 0.03492539999706695,
+          "pred_mean": 0.5197161829919796,
+          "pred_std": 0.03180498356923973
+        },
+        "fixed_60_tokens_test": {
+          "n": 231,
+          "ccc": 0.3324442106300006,
+          "pearson": 0.36060716559124795,
+          "mae": 0.026056514956277785,
+          "truth_mean": 0.5106431840926802,
+          "truth_std": 0.03492539999706695,
+          "pred_mean": 0.5148426865874343,
+          "pred_std": 0.0238204726177594
+        },
+        "vs_whole": {
+          "delta": -0.018871975588462042,
+          "ci_95": [
+            -0.07318281326050266,
+            0.030441311706868
+          ],
+          "n_clusters": 27
+        },
+        "top_dev": [
+          {
+            "method": "semantic_q0.5_min40_max100_tokens",
+            "ccc": 0.42069478581744113
+          },
+          {
+            "method": "fixed_60_tokens",
+            "ccc": 0.4194446347522372
+          },
+          {
+            "method": "fixed_60_words",
+            "ccc": 0.4194446347522372
+          },
+          {
+            "method": "semantic_q0.2_min40_max160_uniform",
+            "ccc": 0.41943145057678927
+          },
+          {
+            "method": "semantic_q0.5_min40_max100_characters",
+            "ccc": 0.418802694807517
+          },
+          {
+            "method": "fixed_60_characters",
+            "ccc": 0.41829810711775234
+          },
+          {
+            "method": "semantic_q0.5_min40_max100_words",
+            "ccc": 0.41695717113616826
+          },
+          {
+            "method": "fixed_60_intensity",
+            "ccc": 0.41675407557007643
+          },
+          {
+            "method": "semantic_q0.2_min40_max100_uniform",
+            "ccc": 0.4157365936542487
+          },
+          {
+            "method": "semantic_q0.5_min40_max100_intensity",
+            "ccc": 0.41573393254610297
+          }
+        ]
+      }
+    },
+    "uniform": {
+      "valence": {
+        "method": "fixed_60_uniform",
+        "dev_ccc": 0.5433706541526856,
+        "test": {
+          "n": 231,
+          "ccc": 0.4047963726548988,
+          "pearson": 0.4180039021988194,
+          "mae": 0.03907511908584899,
+          "truth_mean": 0.4831614797305085,
+          "truth_std": 0.047967780575772646,
+          "pred_mean": 0.49517185774762096,
+          "pred_std": 0.046643834501863116
+        },
+        "whole_test": {
+          "n": 231,
+          "ccc": 0.42100528043442864,
+          "pearson": 0.44300128478153894,
+          "mae": 0.04759374262671588,
+          "truth_mean": 0.4831614797305085,
+          "truth_std": 0.047967780575772646,
+          "pred_mean": 0.49192887033570215,
+          "pred_std": 0.06350626304074446
+        },
+        "fixed_60_tokens_test": {
+          "n": 231,
+          "ccc": 0.41742939898974796,
+          "pearson": 0.4300647334657116,
+          "mae": 0.039638115407830535,
+          "truth_mean": 0.4831614797305085,
+          "truth_std": 0.047967780575772646,
+          "pred_mean": 0.4950312522947042,
+          "pred_std": 0.04870499904486784
+        },
+        "vs_whole": {
+          "delta": -0.016208907779529824,
+          "ci_95": [
+            -0.059885920416514936,
+            0.021177224242737384
+          ],
+          "n_clusters": 27
+        },
+        "top_dev": [
+          {
+            "method": "fixed_60_uniform",
+            "ccc": 0.5433706541526856
+          },
+          {
+            "method": "sentence_intensity",
+            "ccc": 0.5431034095034994
+          },
+          {
+            "method": "semantic_q0.35_min20_max80_characters",
+            "ccc": 0.5397052042169996
+          },
+          {
+            "method": "semantic_q0.5_min20_max80_characters",
+            "ccc": 0.5393203549406128
+          },
+          {
+            "method": "semantic_q0.35_min20_max80_words",
+            "ccc": 0.5387422670871886
+          },
+          {
+            "method": "semantic_q0.35_min20_max80_tokens",
+            "ccc": 0.5384522021744498
+          },
+          {
+            "method": "semantic_q0.5_min20_max80_words",
+            "ccc": 0.5383170892613199
+          },
+          {
+            "method": "semantic_q0.5_min20_max80_tokens",
+            "ccc": 0.5377182692339623
+          },
+          {
+            "method": "semantic_q0.5_min20_max80_intensity",
+            "ccc": 0.5364655527505111
+          },
+          {
+            "method": "fixed_60_characters",
+            "ccc": 0.5357494096853962
+          }
+        ]
+      },
+      "arousal": {
+        "method": "fixed_60_tokens",
+        "dev_ccc": 0.42462274993463994,
+        "test": {
+          "n": 231,
+          "ccc": 0.3518725443563877,
+          "pearson": 0.38045898244642073,
+          "mae": 0.025549481500525124,
+          "truth_mean": 0.5072093399573636,
+          "truth_std": 0.031893387426446915,
+          "pred_mean": 0.5148426865874343,
+          "pred_std": 0.0238204726177594
+        },
+        "whole_test": {
+          "n": 231,
+          "ccc": 0.3585179609516552,
+          "pearson": 0.38616204436242385,
+          "mae": 0.029869382648634327,
+          "truth_mean": 0.5072093399573636,
+          "truth_std": 0.031893387426446915,
+          "pred_mean": 0.5197161829919796,
+          "pred_std": 0.03180498356923973
+        },
+        "fixed_60_tokens_test": {
+          "n": 231,
+          "ccc": 0.3518725443563877,
+          "pearson": 0.38045898244642073,
+          "mae": 0.025549481500525124,
+          "truth_mean": 0.5072093399573636,
+          "truth_std": 0.031893387426446915,
+          "pred_mean": 0.5148426865874343,
+          "pred_std": 0.0238204726177594
+        },
+        "vs_whole": {
+          "delta": -0.006645416595267517,
+          "ci_95": [
+            -0.05558726249078106,
+            0.03717574624854964
+          ],
+          "n_clusters": 27
+        },
+        "top_dev": [
+          {
+            "method": "fixed_60_tokens",
+            "ccc": 0.42462274993463994
+          },
+          {
+            "method": "fixed_60_words",
+            "ccc": 0.42462274993463994
+          },
+          {
+            "method": "fixed_60_characters",
+            "ccc": 0.4231372589476815
+          },
+          {
+            "method": "semantic_q0.5_min40_max100_tokens",
+            "ccc": 0.42118524991752304
+          },
+          {
+            "method": "fixed_60_intensity",
+            "ccc": 0.4207205304352591
+          },
+          {
+            "method": "fixed_60_uniform",
+            "ccc": 0.41790896838852154
+          },
+          {
+            "method": "semantic_q0.5_min40_max100_characters",
+            "ccc": 0.41769330453433734
+          },
+          {
+            "method": "semantic_q0.5_min40_max100_words",
+            "ccc": 0.41690304871639483
+          },
+          {
+            "method": "semantic_q0.2_min40_max160_uniform",
+            "ccc": 0.41643313971268137
+          },
+          {
+            "method": "semantic_q0.5_min40_max160_uniform",
+            "ccc": 0.4162285677182003
+          }
+        ]
+      }
+    }
+  }
+}

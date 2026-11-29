@@ -1,0 +1,27 @@
+{
+  "external_train_rows": 707,
+  "blend_share": 0.25,
+  "changed_targets": [
+    "valence_chunks_weighted_mean"
+  ],
+  "sources": {
+    "uk_commons": {
+      "rows": 93203,
+      "baseline_mean": 0.4991457400446981,
+      "candidate_mean": 0.4991457400446981,
+      "baseline_std": 0.05764626566451297,
+      "candidate_std": 0.05764626566451297,
+      "pearson_with_v7": 0.9860533368274419,
+      "clipped_fraction": 0.0
+    },
+    "us_congress": {
+      "rows": 93203,
+      "baseline_mean": 0.5117728005788548,
+      "candidate_mean": 0.5117728005788548,
+      "baseline_std": 0.06342071494142046,
+      "candidate_std": 0.06342071494142046,
+      "pearson_with_v7": 0.9875135865240403,
+      "clipped_fraction": 0.0
+    }
+  }
+}

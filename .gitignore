@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private challenge data and external labelled corpora.
+data/
+external/
+
+# Generated submissions and fitted models. Keep only the v7/v8 reference CSVs.
+felix_work/outputs/**/submission*.csv
+!felix_work/outputs/calibration_v7/submission_calibrated_v7.csv
+!felix_work/outputs/valence_signal_study/submission_valence_signal_v8.csv
+felix_work/outputs/**/*.joblib
+felix_work/outputs/weak_supervision_v1/diagnostic_sample.csv
+.DS_Store

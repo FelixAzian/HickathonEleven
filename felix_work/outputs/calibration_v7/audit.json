@@ -1,0 +1,26 @@
+{
+  "reference": "EmoBank human sentence V/A ratings, rescaled to [0, 1]",
+  "method": "Global affine mean/std calibration followed by [0, 1] clipping",
+  "targets": {
+    "valence": {
+      "reference_mean": 0.49417726866116685,
+      "reference_std": 0.08717749208861443,
+      "v3_mean": 0.5630709404527456,
+      "v3_std": 0.06529499638738534,
+      "calibrated_mean": 0.49417993584219844,
+      "calibrated_std": 0.0871616831333255,
+      "clipped_fraction": 9.388109824791048e-05,
+      "pearson_with_v3": 0.9999921211410888
+    },
+    "arousal": {
+      "reference_mean": 0.510450004969685,
+      "reference_std": 0.06488422277275536,
+      "v3_mean": 0.4603556767800849,
+      "v3_std": 0.050430111250717245,
+      "calibrated_mean": 0.5104497989041059,
+      "calibrated_std": 0.06488260699612416,
+      "clipped_fraction": 5.364634185594884e-06,
+      "pearson_with_v3": 0.9999990602165324
+    }
+  }
+}

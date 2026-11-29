@@ -1,0 +1,41 @@
+{
+  "comparison": "EmoBank reference, not the challenge NRC baseline",
+  "scope": "Canadian parliamentary human text ratings; held-out dates",
+  "hidden_target_improvement_proven": false,
+  "english": {
+    "valence": {
+      "n_test": 142,
+      "share": 0.75,
+      "reference_ccc": 0.1984857061865242,
+      "adapted_ccc": 0.5536487321520305,
+      "blend_ccc": 0.3188426402024229,
+      "blend_gain_bootstrap_95pct": [
+        0.05509421163198283,
+        0.1893702856916148
+      ]
+    },
+    "arousal": {
+      "n_test": 142,
+      "share": 0.75,
+      "reference_ccc": 0.12032573072780611,
+      "adapted_ccc": 0.3711785227540081,
+      "blend_ccc": 0.21989278549009367,
+      "blend_gain_bootstrap_95pct": [
+        0.02676092817764325,
+        0.1830540396732646
+      ]
+    }
+  },
+  "french": {
+    "valence": {
+      "n_test": 59,
+      "adapted_ccc": 0.4249396253447884,
+      "no_independent_french_reference": true
+    },
+    "arousal": {
+      "n_test": 59,
+      "adapted_ccc": 0.15340658731673035,
+      "no_independent_french_reference": true
+    }
+  }
+}
