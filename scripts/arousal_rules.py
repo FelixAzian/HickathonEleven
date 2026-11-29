@@ -8,8 +8,6 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 from zipfile import ZipFile
 
-import polars as pl
-
 from scripts.nrc_arousal import load_arousal_lexicon, weighted_arousal
 
 
@@ -37,6 +35,8 @@ def french_lexicon(path: Path, english: dict[str, float]) -> dict[str, float]:
 
 
 def main():
+    import polars as pl
+
     data = Path(__file__).resolve().parents[1] / "data"
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=data / "x_test_final.csv")
