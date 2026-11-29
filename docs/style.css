@@ -183,3 +183,21 @@ footer { padding: 40px 0 60px; border-top: 1px solid var(--line); color: var(--i
   .card { padding: 14px; }
   .row-label { font-size: 12px; }
 }
+
+/* collapsible card (peak table) */
+details.fold { padding: 0; margin-top: 16px; }
+details.fold > summary {
+  list-style: none; cursor: pointer; padding: 16px 20px; display: flex; align-items: center;
+  justify-content: space-between; gap: 12px; border-radius: 12px;
+}
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::after {
+  content: ""; flex: none; width: 9px; height: 9px; margin-right: 4px;
+  border-right: 2px solid var(--ink-2); border-bottom: 2px solid var(--ink-2);
+  transform: rotate(45deg); transition: transform .2s;
+}
+details.fold[open] > summary::after { transform: rotate(-135deg); }
+details.fold > summary:hover { background: var(--chip); }
+details.fold > summary .fold-title { display: block; font-weight: 700; font-size: 17px; color: var(--ink); }
+details.fold > summary .sub { display: block; margin: 2px 0 0; }
+.fold-body { padding: 0 20px 20px; }

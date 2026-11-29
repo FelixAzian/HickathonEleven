@@ -183,15 +183,22 @@
         <p class="note">0 = attention 2 to 6 months before the peak, 1 = each audience's own peak. Curves smoothed over 3 months.
           Half-life = months after the audience's own peak until attention falls below 0.5.</p>
       </div>
-      <div class="card">
-        <h3>Explore the peaks one by one</h3>
-        <p class="sub">Months until attention halves, by audience. "No reaction" = no peak of its own around the press peak.</p>
-        <div class="controls">
-          <div class="ctl"><label for="mem-country">Country</label><select id="mem-country"></select></div>
-          <div class="ctl"><label for="mem-topic">Topic</label><select id="mem-topic"></select></div>
+      <details class="card fold">
+        <summary>
+          <span>
+            <span class="fold-title">Explore the peaks one by one</span>
+            <span class="sub">Months until attention halves, peak by peak, with filters by country and topic</span>
+          </span>
+        </summary>
+        <div class="fold-body">
+          <p class="sub">"No reaction" = no peak of its own around the press peak.</p>
+          <div class="controls">
+            <div class="ctl"><label for="mem-country">Country</label><select id="mem-country"></select></div>
+            <div class="ctl"><label for="mem-topic">Topic</label><select id="mem-topic"></select></div>
+          </div>
+          <div class="table-scroll"><table id="mem-table"></table></div>
         </div>
-        <div class="table-scroll"><table id="mem-table"></table></div>
-      </div>
+      </details>
     </div>
   </section>
 
