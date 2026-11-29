@@ -234,3 +234,6 @@ topics/external/gdelt/
 # large contest data files (keep local only)
 data/sample_x_*
 data/x_*.csv
+
+# Local model outputs shared between teammates (e.g. Lou aligned PCA), not versioned
+results/
